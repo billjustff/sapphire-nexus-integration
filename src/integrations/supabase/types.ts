@@ -10,7 +10,7 @@ export type Database = {
   // Allows to automatically instantiate createClient with right options
   // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
   __InternalSupabase: {
-    PostgrestVersion: "14.5"
+    PostgrestVersion: "14.18"
   }
   public: {
     Tables: {
@@ -27,8 +27,9 @@ export type Database = {
           success_rate: number
           system_prompt: string
           temperature: number
-          tools: Json
+          tools: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -41,7 +42,7 @@ export type Database = {
           success_rate?: number
           system_prompt?: string
           temperature?: number
-          tools?: Json
+          tools?: NonNullable<Json>
         }
         Update: {
           created_at?: string
@@ -55,7 +56,7 @@ export type Database = {
           success_rate?: number
           system_prompt?: string
           temperature?: number
-          tools?: Json
+          tools?: NonNullable<Json>
         }
         Relationships: [
           {
@@ -81,6 +82,7 @@ export type Database = {
           output_summary: string | null
           tokens: number
         }
+        ComputedFields: never
         Insert: {
           agent_id?: string | null
           confidence?: number
@@ -140,6 +142,7 @@ export type Database = {
           quality_score: number
           status: string
         }
+        ComputedFields: never
         Insert: {
           context_window?: number
           created_at?: string
@@ -193,6 +196,7 @@ export type Database = {
           slug: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           base_url?: string | null
           category?: string
@@ -234,6 +238,7 @@ export type Database = {
           sync_frequency: string
           webhook_url: string | null
         }
+        ComputedFields: never
         Insert: {
           auth_type?: string
           category?: string
@@ -292,6 +297,7 @@ export type Database = {
           service_id: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string
@@ -361,6 +367,7 @@ export type Database = {
           status_code: number
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           error_message?: string | null
           id?: string
@@ -415,6 +422,7 @@ export type Database = {
           uptime_pct: number
           version: string
         }
+        ComputedFields: never
         Insert: {
           avg_latency_ms?: number
           category?: string
@@ -467,10 +475,11 @@ export type Database = {
           entity_type: string
           id: string
           ip: string | null
-          metadata: Json
+          metadata: NonNullable<Json>
           occurred_at: string
           severity: string
         }
+        ComputedFields: never
         Insert: {
           action: string
           actor?: string
@@ -478,7 +487,7 @@ export type Database = {
           entity_type: string
           id?: string
           ip?: string | null
-          metadata?: Json
+          metadata?: NonNullable<Json>
           occurred_at?: string
           severity?: string
         }
@@ -489,7 +498,7 @@ export type Database = {
           entity_type?: string
           id?: string
           ip?: string | null
-          metadata?: Json
+          metadata?: NonNullable<Json>
           occurred_at?: string
           severity?: string
         }
@@ -497,9 +506,9 @@ export type Database = {
       }
       automation_rules: {
         Row: {
-          action_config: Json
+          action_config: NonNullable<Json>
           action_type: string
-          condition: Json
+          condition: NonNullable<Json>
           created_at: string
           enabled: boolean
           id: string
@@ -508,10 +517,11 @@ export type Database = {
           run_count: number
           trigger_type: string
         }
+        ComputedFields: never
         Insert: {
-          action_config?: Json
+          action_config?: NonNullable<Json>
           action_type?: string
-          condition?: Json
+          condition?: NonNullable<Json>
           created_at?: string
           enabled?: boolean
           id?: string
@@ -521,9 +531,9 @@ export type Database = {
           trigger_type?: string
         }
         Update: {
-          action_config?: Json
+          action_config?: NonNullable<Json>
           action_type?: string
-          condition?: Json
+          condition?: NonNullable<Json>
           created_at?: string
           enabled?: boolean
           id?: string
@@ -548,6 +558,7 @@ export type Database = {
           renewal_date: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           billing_cycle?: string
           created_at?: string
@@ -596,6 +607,7 @@ export type Database = {
           size_kb: number
           ttl_hours: number
         }
+        ComputedFields: never
         Insert: {
           cache_key: string
           cost_saved_usd?: number
@@ -632,6 +644,7 @@ export type Database = {
           status: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           created_at?: string
@@ -677,6 +690,7 @@ export type Database = {
           region: string
           retention_days: number
         }
+        ComputedFields: never
         Insert: {
           compliance_tags?: string[]
           created_at?: string
@@ -714,6 +728,7 @@ export type Database = {
           label: string
           scope: string
         }
+        ComputedFields: never
         Insert: {
           description?: string | null
           engaged?: boolean
@@ -743,7 +758,7 @@ export type Database = {
           fn_name: string | null
           id: string
           message: string
-          metadata: Json
+          metadata: NonNullable<Json>
           occurred_at: string
           resolved: boolean
           route: string | null
@@ -752,13 +767,14 @@ export type Database = {
           stack: string | null
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           fingerprint: string
           fn_name?: string | null
           id?: string
           message: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           occurred_at?: string
           resolved?: boolean
           route?: string | null
@@ -773,7 +789,7 @@ export type Database = {
           fn_name?: string | null
           id?: string
           message?: string
-          metadata?: Json
+          metadata?: NonNullable<Json>
           occurred_at?: string
           resolved?: boolean
           route?: string | null
@@ -794,6 +810,7 @@ export type Database = {
           result: string
           to_model: string
         }
+        ComputedFields: never
         Insert: {
           extra_latency_ms?: number
           from_model: string
@@ -823,13 +840,14 @@ export type Database = {
           dataset_name: string
           dataset_rows: number
           id: string
-          metrics: Json
+          metrics: NonNullable<Json>
           name: string
           progress: number
           result_model_id: string | null
           started_at: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           base_model: string
           completed_at?: string | null
@@ -838,7 +856,7 @@ export type Database = {
           dataset_name: string
           dataset_rows?: number
           id?: string
-          metrics?: Json
+          metrics?: NonNullable<Json>
           name: string
           progress?: number
           result_model_id?: string | null
@@ -853,7 +871,7 @@ export type Database = {
           dataset_name?: string
           dataset_rows?: number
           id?: string
-          metrics?: Json
+          metrics?: NonNullable<Json>
           name?: string
           progress?: number
           result_model_id?: string | null
@@ -875,6 +893,7 @@ export type Database = {
           status: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           impact?: string | null
@@ -923,6 +942,7 @@ export type Database = {
           status: string
           tax_usd: number
         }
+        ComputedFields: never
         Insert: {
           amount_usd?: number
           due_at?: string | null
@@ -971,6 +991,7 @@ export type Database = {
           status: string
           suite: string
         }
+        ComputedFields: never
         Insert: {
           baseline?: number
           evaluated_at?: string
@@ -1014,6 +1035,7 @@ export type Database = {
           stage: string
           version: string
         }
+        ComputedFields: never
         Insert: {
           deprecate_at?: string | null
           id?: string
@@ -1057,6 +1079,7 @@ export type Database = {
           status: string
           version: string
         }
+        ComputedFields: never
         Insert: {
           accuracy?: number
           created_at?: string
@@ -1095,6 +1118,7 @@ export type Database = {
           service_id: string | null
           used_this_month: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           enabled?: boolean
@@ -1138,6 +1162,7 @@ export type Database = {
           prompt_id: string | null
           version: number
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -1180,6 +1205,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           current_version?: number
@@ -1217,6 +1243,7 @@ export type Database = {
           service_id: string | null
           window_seconds: number
         }
+        ComputedFields: never
         Insert: {
           action_on_exceed?: string
           burst?: number
@@ -1262,6 +1289,7 @@ export type Database = {
           role_name: string
           service_id: string | null
         }
+        ComputedFields: never
         Insert: {
           can_admin?: boolean
           can_read?: boolean
@@ -1305,6 +1333,7 @@ export type Database = {
           sort_order: number
           target_model: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -1343,6 +1372,7 @@ export type Database = {
           severity_threshold: string
           violations_30d: number
         }
+        ComputedFields: never
         Insert: {
           action?: string
           category?: string
@@ -1379,6 +1409,7 @@ export type Database = {
           status: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           description?: string | null
@@ -1414,6 +1445,7 @@ export type Database = {
           value: string
           value_type: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           description?: string | null
@@ -1448,6 +1480,7 @@ export type Database = {
           service_id: string | null
           tokens: number
         }
+        ComputedFields: never
         Insert: {
           avg_latency_ms?: number
           cost_usd?: number
@@ -1503,6 +1536,7 @@ export type Database = {
           tokens_in: number
           tokens_out: number
         }
+        ComputedFields: never
         Insert: {
           cost_usd?: number
           id?: string
@@ -1561,6 +1595,7 @@ export type Database = {
           type: string
           wallet_id: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           balance_after?: number
@@ -1603,6 +1638,7 @@ export type Database = {
           name: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           auto_topup?: boolean
           auto_topup_amount?: number
