@@ -59,11 +59,11 @@ const CHILD_IDS = [
 ] as const;
 
 const CHART_COLORS = [
-  "hsl(var(--chart-1))",
-  "hsl(var(--chart-2))",
-  "hsl(var(--chart-3))",
-  "hsl(var(--chart-4))",
-  "hsl(var(--chart-5))",
+  "var(--color-chart-1)",
+  "var(--color-chart-2)",
+  "var(--color-chart-3)",
+  "var(--color-chart-4)",
+  "var(--color-chart-5)",
 ];
 
 function useScrollIntoFocus(view: string | undefined) {
@@ -256,25 +256,25 @@ export default function DashboardScreen({ view }: { view?: string | undefined })
                 <AreaChart data={byDay}>
                   <defs>
                     <linearGradient id="reqGrad" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="5%" stopColor="hsl(var(--chart-1))" stopOpacity={0.5} />
-                      <stop offset="95%" stopColor="hsl(var(--chart-1))" stopOpacity={0} />
+                      <stop offset="5%" stopColor="var(--color-chart-1)" stopOpacity={0.5} />
+                      <stop offset="95%" stopColor="var(--color-chart-1)" stopOpacity={0} />
                     </linearGradient>
                     <linearGradient id="costGrad" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="5%" stopColor="hsl(var(--chart-3))" stopOpacity={0.5} />
-                      <stop offset="95%" stopColor="hsl(var(--chart-3))" stopOpacity={0} />
+                      <stop offset="5%" stopColor="var(--color-chart-3)" stopOpacity={0.5} />
+                      <stop offset="95%" stopColor="var(--color-chart-3)" stopOpacity={0} />
                     </linearGradient>
                   </defs>
-                  <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-                  <XAxis dataKey="day" tickFormatter={(v: string) => day(v)} stroke="hsl(var(--muted-foreground))" fontSize={12} />
-                  <YAxis yAxisId="left" stroke="hsl(var(--muted-foreground))" fontSize={12} />
-                  <YAxis yAxisId="right" orientation="right" stroke="hsl(var(--muted-foreground))" fontSize={12} />
+                  <CartesianGrid strokeDasharray="3 3" stroke="var(--color-border)" />
+                  <XAxis dataKey="day" tickFormatter={(v: string) => day(v)} stroke="var(--color-muted-foreground)" fontSize={12} />
+                  <YAxis yAxisId="left" stroke="var(--color-muted-foreground)" fontSize={12} />
+                  <YAxis yAxisId="right" orientation="right" stroke="var(--color-muted-foreground)" fontSize={12} />
                   <Tooltip
-                    contentStyle={{ background: "hsl(var(--card))", border: "1px solid hsl(var(--border))", borderRadius: 8 }}
+                    contentStyle={{ background: "var(--color-card)", border: "1px solid var(--color-border)", borderRadius: 8 }}
                     labelFormatter={(v: string) => day(v)}
                   />
                   <Legend />
-                  <Area yAxisId="left" type="monotone" dataKey="requests" name="Requests" stroke="hsl(var(--chart-1))" fill="url(#reqGrad)" />
-                  <Area yAxisId="right" type="monotone" dataKey="cost" name="Cost (USD)" stroke="hsl(var(--chart-3))" fill="url(#costGrad)" />
+                  <Area yAxisId="left" type="monotone" dataKey="requests" name="Requests" stroke="var(--color-chart-1)" fill="url(#reqGrad)" />
+                  <Area yAxisId="right" type="monotone" dataKey="cost" name="Cost (USD)" stroke="var(--color-chart-3)" fill="url(#costGrad)" />
                 </AreaChart>
               </ResponsiveContainer>
             </div>
@@ -293,7 +293,7 @@ export default function DashboardScreen({ view }: { view?: string | undefined })
                       <Cell key={i} fill={CHART_COLORS[i % CHART_COLORS.length]} />
                     ))}
                   </Pie>
-                  <Tooltip contentStyle={{ background: "hsl(var(--card))", border: "1px solid hsl(var(--border))", borderRadius: 8 }} />
+                  <Tooltip contentStyle={{ background: "var(--color-card)", border: "1px solid var(--color-border)", borderRadius: 8 }} />
                   <Legend />
                 </PieChart>
               </ResponsiveContainer>

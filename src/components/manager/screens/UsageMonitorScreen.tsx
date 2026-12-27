@@ -277,11 +277,11 @@ export default function UsageMonitorScreen({ view }: { view?: string | undefined
             <div className="h-72">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={perProduct}>
-                  <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-                  <XAxis dataKey="product" stroke="hsl(var(--muted-foreground))" fontSize={12} interval={0} angle={-20} textAnchor="end" height={60} />
-                  <YAxis stroke="hsl(var(--muted-foreground))" fontSize={12} />
-                  <Tooltip contentStyle={{ background: "hsl(var(--card))", border: "1px solid hsl(var(--border))", borderRadius: 8 }} />
-                  <Bar dataKey="requests" name="Requests" fill="hsl(var(--chart-1))" radius={[4, 4, 0, 0]} />
+                  <CartesianGrid strokeDasharray="3 3" stroke="var(--color-border)" />
+                  <XAxis dataKey="product" stroke="var(--color-muted-foreground)" fontSize={12} interval={0} angle={-20} textAnchor="end" height={60} />
+                  <YAxis stroke="var(--color-muted-foreground)" fontSize={12} />
+                  <Tooltip contentStyle={{ background: "var(--color-card)", border: "1px solid var(--color-border)", borderRadius: 8 }} />
+                  <Bar dataKey="requests" name="Requests" fill="var(--color-chart-1)" radius={[4, 4, 0, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             </div>
@@ -303,11 +303,11 @@ export default function UsageMonitorScreen({ view }: { view?: string | undefined
               <div className="h-64">
                 <ResponsiveContainer width="100%" height="100%">
                   <BarChart data={perSource} layout="vertical" margin={{ left: 20 }}>
-                    <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-                    <XAxis type="number" stroke="hsl(var(--muted-foreground))" fontSize={12} />
-                    <YAxis dataKey="source" type="category" stroke="hsl(var(--muted-foreground))" fontSize={12} width={100} />
-                    <Tooltip contentStyle={{ background: "hsl(var(--card))", border: "1px solid hsl(var(--border))", borderRadius: 8 }} />
-                    <Bar dataKey="requests" name="Requests" fill="hsl(var(--chart-2))" radius={[0, 4, 4, 0]} />
+                    <CartesianGrid strokeDasharray="3 3" stroke="var(--color-border)" />
+                    <XAxis type="number" stroke="var(--color-muted-foreground)" fontSize={12} />
+                    <YAxis dataKey="source" type="category" stroke="var(--color-muted-foreground)" fontSize={12} width={100} />
+                    <Tooltip contentStyle={{ background: "var(--color-card)", border: "1px solid var(--color-border)", borderRadius: 8 }} />
+                    <Bar dataKey="requests" name="Requests" fill="var(--color-chart-2)" radius={[0, 4, 4, 0]} />
                   </BarChart>
                 </ResponsiveContainer>
               </div>
@@ -440,11 +440,11 @@ export default function UsageMonitorScreen({ view }: { view?: string | undefined
               <div className="h-64">
                 <ResponsiveContainer width="100%" height="100%">
                   <BarChart data={latencyBuckets}>
-                    <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-                    <XAxis dataKey="label" stroke="hsl(var(--muted-foreground))" fontSize={12} />
-                    <YAxis stroke="hsl(var(--muted-foreground))" fontSize={12} />
-                    <Tooltip contentStyle={{ background: "hsl(var(--card))", border: "1px solid hsl(var(--border))", borderRadius: 8 }} />
-                    <Bar dataKey="count" name="Requests" fill="hsl(var(--chart-4))" radius={[4, 4, 0, 0]} />
+                    <CartesianGrid strokeDasharray="3 3" stroke="var(--color-border)" />
+                    <XAxis dataKey="label" stroke="var(--color-muted-foreground)" fontSize={12} />
+                    <YAxis stroke="var(--color-muted-foreground)" fontSize={12} />
+                    <Tooltip contentStyle={{ background: "var(--color-card)", border: "1px solid var(--color-border)", borderRadius: 8 }} />
+                    <Bar dataKey="count" name="Requests" fill="var(--color-chart-4)" radius={[4, 4, 0, 0]} />
                   </BarChart>
                 </ResponsiveContainer>
               </div>

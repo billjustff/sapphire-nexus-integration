@@ -173,7 +173,7 @@ function SidebarContent({
                     collapsed && "flex-none justify-center px-0",
                     isActive
                       ? "bg-primary/18 font-medium text-foreground"
-                      : "text-muted-foreground hover:bg-white/[0.04] hover:text-foreground",
+                      : "text-muted-foreground hover:bg-foreground/[0.04] hover:text-foreground",
                   )}
                 >
                   {isActive && (
@@ -217,7 +217,7 @@ function SidebarContent({
                           "relative flex items-center gap-2 rounded-lg px-2.5 py-1.5 text-[13px] transition-colors",
                           childActive
                             ? "bg-primary/15 font-medium text-foreground"
-                            : "text-muted-foreground hover:bg-white/[0.04] hover:text-foreground",
+                            : "text-muted-foreground hover:bg-foreground/[0.04] hover:text-foreground",
                         )}
                       >
                         <ChildIcon className="h-3.5 w-3.5 shrink-0" />

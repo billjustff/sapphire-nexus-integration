@@ -20,11 +20,11 @@ export function PageHeader({
     <header className="hero-surface relative overflow-hidden px-5 py-6 sm:px-7 sm:py-8">
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 opacity-40 bg-[radial-gradient(60%_120%_at_85%_0%,rgba(255,255,255,0.35),transparent_60%)]"
+        className="hero-highlight pointer-events-none absolute inset-0 opacity-40"
       />
       <div className="relative grid grid-cols-[minmax(0,1fr)_auto] items-end gap-4 sm:flex sm:flex-wrap sm:justify-between">
         <div className="min-w-0">
-          <h1 className="text-2xl font-semibold sm:text-3xl lg:text-[34px]">
+          <h1 className="truncate text-2xl font-semibold tracking-tight sm:text-3xl lg:text-[34px]">
             {title}
           </h1>
           {description ? (

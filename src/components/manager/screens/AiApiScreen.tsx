@@ -91,11 +91,11 @@ function ModelUsageChart({ usage }: { usage: Row[] }) {
         <p className="mb-1 text-xs font-medium text-muted-foreground">Requests / day</p>
         <ResponsiveContainer width="100%" height="100%">
           <AreaChart data={chartData}>
-            <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-            <XAxis dataKey="day" tick={{ fontSize: 10 }} stroke="hsl(var(--muted-foreground))" />
-            <YAxis tick={{ fontSize: 10 }} stroke="hsl(var(--muted-foreground))" />
-            <Tooltip contentStyle={{ background: "hsl(var(--card))", border: "1px solid hsl(var(--border))" }} />
-            <Area type="monotone" dataKey="requests" stroke="hsl(var(--chart-1))" fill="hsl(var(--chart-1))" fillOpacity={0.25} />
+            <CartesianGrid strokeDasharray="3 3" stroke="var(--color-border)" />
+            <XAxis dataKey="day" tick={{ fontSize: 10 }} stroke="var(--color-muted-foreground)" />
+            <YAxis tick={{ fontSize: 10 }} stroke="var(--color-muted-foreground)" />
+            <Tooltip contentStyle={{ background: "var(--color-card)", border: "1px solid var(--color-border)" }} />
+            <Area type="monotone" dataKey="requests" stroke="var(--color-chart-1)" fill="var(--color-chart-1)" fillOpacity={0.25} />
           </AreaChart>
         </ResponsiveContainer>
       </div>
@@ -103,11 +103,11 @@ function ModelUsageChart({ usage }: { usage: Row[] }) {
         <p className="mb-1 text-xs font-medium text-muted-foreground">Cost (USD) / day</p>
         <ResponsiveContainer width="100%" height="100%">
           <BarChart data={chartData}>
-            <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-            <XAxis dataKey="day" tick={{ fontSize: 10 }} stroke="hsl(var(--muted-foreground))" />
-            <YAxis tick={{ fontSize: 10 }} stroke="hsl(var(--muted-foreground))" />
-            <Tooltip contentStyle={{ background: "hsl(var(--card))", border: "1px solid hsl(var(--border))" }} />
-            <Bar dataKey="cost" fill="hsl(var(--chart-2))" radius={[3, 3, 0, 0]} />
+            <CartesianGrid strokeDasharray="3 3" stroke="var(--color-border)" />
+            <XAxis dataKey="day" tick={{ fontSize: 10 }} stroke="var(--color-muted-foreground)" />
+            <YAxis tick={{ fontSize: 10 }} stroke="var(--color-muted-foreground)" />
+            <Tooltip contentStyle={{ background: "var(--color-card)", border: "1px solid var(--color-border)" }} />
+            <Bar dataKey="cost" fill="var(--color-chart-2)" radius={[3, 3, 0, 0]} />
           </BarChart>
         </ResponsiveContainer>
       </div>

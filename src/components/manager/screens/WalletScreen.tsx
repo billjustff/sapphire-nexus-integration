@@ -223,22 +223,22 @@ export default function WalletScreen({ view }: { view?: string | undefined }) {
                 <AreaChart data={chartData}>
                   <defs>
                     <linearGradient id="walletBalanceFill" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="5%" stopColor="hsl(var(--chart-1))" stopOpacity={0.4} />
-                      <stop offset="95%" stopColor="hsl(var(--chart-1))" stopOpacity={0} />
+                      <stop offset="5%" stopColor="var(--color-chart-1)" stopOpacity={0.4} />
+                      <stop offset="95%" stopColor="var(--color-chart-1)" stopOpacity={0} />
                     </linearGradient>
                   </defs>
-                  <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-                  <XAxis dataKey="date" tick={{ fontSize: 11 }} stroke="hsl(var(--muted-foreground))" />
-                  <YAxis tick={{ fontSize: 11 }} stroke="hsl(var(--muted-foreground))" />
+                  <CartesianGrid strokeDasharray="3 3" stroke="var(--color-border)" />
+                  <XAxis dataKey="date" tick={{ fontSize: 11 }} stroke="var(--color-muted-foreground)" />
+                  <YAxis tick={{ fontSize: 11 }} stroke="var(--color-muted-foreground)" />
                   <RTooltip
                     contentStyle={{
-                      background: "hsl(var(--card))",
-                      border: "1px solid hsl(var(--border))",
+                      background: "var(--color-card)",
+                      border: "1px solid var(--color-border)",
                       borderRadius: 8,
                     }}
                     formatter={(v: number) => inr(v)}
                   />
-                  <Area type="monotone" dataKey="balance" stroke="hsl(var(--chart-1))" fill="url(#walletBalanceFill)" />
+                  <Area type="monotone" dataKey="balance" stroke="var(--color-chart-1)" fill="url(#walletBalanceFill)" />
                 </AreaChart>
               </ResponsiveContainer>
             )}

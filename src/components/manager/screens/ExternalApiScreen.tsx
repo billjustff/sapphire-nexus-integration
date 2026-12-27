@@ -95,12 +95,12 @@ function CategoryTrafficChart({ usage, logs }: { usage: Row[]; logs: Row[] }) {
         <p className="mb-1 text-xs font-medium text-muted-foreground">Requests vs errors / day</p>
         <ResponsiveContainer width="100%" height="100%">
           <BarChart data={usageChart}>
-            <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-            <XAxis dataKey="day" tick={{ fontSize: 10 }} stroke="hsl(var(--muted-foreground))" />
-            <YAxis tick={{ fontSize: 10 }} stroke="hsl(var(--muted-foreground))" />
-            <Tooltip contentStyle={{ background: "hsl(var(--card))", border: "1px solid hsl(var(--border))" }} />
-            <Bar dataKey="requests" fill="hsl(var(--chart-1))" radius={[3, 3, 0, 0]} />
-            <Bar dataKey="errors" fill="hsl(var(--chart-4))" radius={[3, 3, 0, 0]} />
+            <CartesianGrid strokeDasharray="3 3" stroke="var(--color-border)" />
+            <XAxis dataKey="day" tick={{ fontSize: 10 }} stroke="var(--color-muted-foreground)" />
+            <YAxis tick={{ fontSize: 10 }} stroke="var(--color-muted-foreground)" />
+            <Tooltip contentStyle={{ background: "var(--color-card)", border: "1px solid var(--color-border)" }} />
+            <Bar dataKey="requests" fill="var(--color-chart-1)" radius={[3, 3, 0, 0]} />
+            <Bar dataKey="errors" fill="var(--color-chart-4)" radius={[3, 3, 0, 0]} />
           </BarChart>
         </ResponsiveContainer>
       </div>
@@ -108,11 +108,11 @@ function CategoryTrafficChart({ usage, logs }: { usage: Row[]; logs: Row[] }) {
         <p className="mb-1 text-xs font-medium text-muted-foreground">Avg request latency / day (ms)</p>
         <ResponsiveContainer width="100%" height="100%">
           <LineChart data={latencyChart}>
-            <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-            <XAxis dataKey="day" tick={{ fontSize: 10 }} stroke="hsl(var(--muted-foreground))" />
-            <YAxis tick={{ fontSize: 10 }} stroke="hsl(var(--muted-foreground))" />
-            <Tooltip contentStyle={{ background: "hsl(var(--card))", border: "1px solid hsl(var(--border))" }} />
-            <Line type="monotone" dataKey="latency" stroke="hsl(var(--chart-2))" strokeWidth={2} dot={false} />
+            <CartesianGrid strokeDasharray="3 3" stroke="var(--color-border)" />
+            <XAxis dataKey="day" tick={{ fontSize: 10 }} stroke="var(--color-muted-foreground)" />
+            <YAxis tick={{ fontSize: 10 }} stroke="var(--color-muted-foreground)" />
+            <Tooltip contentStyle={{ background: "var(--color-card)", border: "1px solid var(--color-border)" }} />
+            <Line type="monotone" dataKey="latency" stroke="var(--color-chart-2)" strokeWidth={2} dot={false} />
           </LineChart>
         </ResponsiveContainer>
       </div>
